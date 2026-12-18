@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FreeSteamCracker — 多源自动解析：GitHub + SteamTools.games + ManifestHub 手动回退"""
+"""FreeSteamCracker — 多源自动解析：GitHub + SteamTools.games + ManifestHub 手动回退  -   deepseek's love was put into this"""
 
 import ctypes, json, os, re, shutil, socket, struct, subprocess, sys, tempfile, threading, time
 import traceback, urllib.error, urllib.parse, urllib.request, winreg, zipfile
